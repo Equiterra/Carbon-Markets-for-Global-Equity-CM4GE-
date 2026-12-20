@@ -1,298 +1,51 @@
-# Carbon-Markets-for-Global-Equity-CM4GE-
-Carbon Markets for Global Equity (CM4GE): A sovereign-aligned framework for climate finance and carbon markets under the Paris Agreement.
+# CM4GE: Carbon Markets for Global Equity
 
-## Overview
-CM4GE is a framework designed to reposition carbon markets as a core component of sovereign climate finance architecture.
+**Finance · Equity · Earth**
 
-It proposes a transition from fragmented project-based mechanisms toward integrated, scalable, and equity-aligned financial systems.
+Carbon markets are not failing. They are structurally unfinished.
 
-## Core Principles
-- Sovereign alignment (NDC-driven)
-- Environmental integrity (data-backed MRV)
-- Financial scalability
-- Equity and value redistribution
-- Market infrastructure development
+CM4GE (Carbon Markets for Global Equity) is a framework for sovereigns, multilateral development banks (MDBs) and institutional investors. It sets out how mitigation outcomes can move from project-level credits to sovereign-authorized, bankable and equitably shared climate finance, with Article 6 of the Paris Agreement as the settlement layer.
 
-## Scope
-- Article 6 mechanisms
-- Voluntary and compliance carbon markets
-- Adaptation-linked finance
-- Digital MRV systems
+## Current edition: Version 5.1 (19 December 2026)
 
-## Objective
-To bridge climate outcomes with capital markets while ensuring equitable value distribution across the Global South.
+| Language | Document | Pages |
+|---|---|---|
+| English | [CM4GE_V5.1_EN.pdf](releases/v5.1/CM4GE_V5.1_EN.pdf) | 76 |
+| Spanish | [CM4GE_V5.1_ES.pdf](releases/v5.1/CM4GE_V5.1_ES.pdf) | 85 |
 
----
+Checksums are in [releases/v5.1/SHA256SUMS.txt](releases/v5.1/SHA256SUMS.txt). Earlier editions are kept in [archive](archive/). See the [changelog](CHANGELOG.md) for what each edition changed.
 
-*Equiterra Capital | Finance • Equity • Earth*
+Version 5.1 follows two regulatory events: Commission Implementing Regulation (EU) 2026/2498 on recognition of carbon prices paid in third countries under the EU Carbon Border Adjustment Mechanism (CBAM), and the Article 6 guidance issued at the eighth session of the Conference of the Parties serving as the meeting of the Parties to the Paris Agreement (CMA.8) in Antalya in November 2026.
 
-# CM4GE — Carbon Markets for Global Equity
+## The doctrine in brief
 
-## Finance • Equity • Earth
+1. **Sovereign infrastructure, not merely project markets.** The sovereign's strategic resource is its authority to set the terms of authorization, not automatic ownership of every underlying unit.
+2. **Integrity as a financial prerequisite.** Credible baselines, conservative quantification, independent verification and traceable registry records come before financial participation.
+3. **Equity as structural, not rhetorical.** Host-country value capture, tenure rights and community benefit sharing sit in legal and economic structures.
+4. **Article 6 as the international settlement layer.** Article 6.2 cooperative approaches and Article 6.4 centralized crediting are complementary, and their accounting functionality is still emerging.
+5. **Fiscal integration.** CBAM is a concrete precedent for carbon pricing as fiscal and industrial policy. Its Article 9 gives conditional recognition, not a route to surrender carbon credits at the EU border.
+6. **Global South as authorizing sovereign.** Value is governed through authorization capacity, pricing and negotiated allocation.
 
-Carbon markets are not failing.  
-They are structurally incomplete.
+Operating rules: demand comes first, integrity and rights are hard gates, authorization is not ownership, statistical recognition is not financial recognition, and economic benefit is not contracted revenue.
 
-CM4GE is a framework to transform carbon markets into **sovereign-aligned climate finance infrastructure**, connecting environmental outcomes with global capital flows.
+## Structure of the document
 
----
+Nine parts and 23 chapters: structural diagnosis, the CM4GE doctrine, Article 6 as settlement layer, adaptation, measurement and national accounting, institutional capital and MDB engagement, the fiscal-carbon turn, Global South strategic position, and an implementation roadmap for 2026 to 2035. Appendices cover structural rules, an implementation tracker, a transaction execution reference and the change and evidence register from V5.0 to V5.1. A glossary and a regulatory bibliography close the document.
 
-## What CM4GE Does
+## How to cite
 
-- Repositions carbon as a **sovereign financial asset**
-- Defines **Article 6 as the global settlement layer**
-- Embeds **equity as a structural principle**
-- Connects **carbon markets to capital markets**
+Use the "Cite this repository" button on GitHub, or [CITATION.cff](CITATION.cff). Cite the edition and date, for example: Leroy, A. L. (2026). *CM4GE: Carbon Markets for Global Equity, Version 5.1*. Equiterra Capital LLC, 19 December 2026.
 
----
+## Comments and corrections
 
-## The Problem
+Factual corrections, source updates and substantive comments are welcome through [issues](../../issues/new/choose). Comments are reviewed by the author. Accepted changes appear in a later edition, not in a released PDF.
 
-Today’s carbon markets are:
-- Fragmented  
-- Project-based  
-- Weakly connected to sovereign systems  
-- Lacking institutional capital integration  
+## License and use
 
----
+The documents are published under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](LICENSE). You may share and cite them with attribution. You may not publish modified versions or use them commercially without written permission. The name CM4GE and the Equiterra Capital name and marks are not licensed. See [NOTICE.md](NOTICE.md).
 
-## The Shift
-
-CM4GE transforms:
-
-| Today | CM4GE |
-|------|------|
-| Project credits | Sovereign carbon assets |
-| Fragmented markets | Integrated financial architecture |
-| Voluntary demand | Structured demand systems |
-| Integrity debates | Integrity as financial prerequisite |
-
----
-
-## Architecture
-
-👉 See system architecture:  
-[CM4GE Architecture](./assets/cm4ge-architecture.md)
-
----
-
-## Core Pillars
-
-1. **Carbon as Sovereign Infrastructure**  
-2. **Environmental Integrity as Non-Negotiable**  
-3. **Equity as Structural Principle**  
-4. **Article 6 as Settlement Layer**  
-
----
-
-## Applications
-
-- Article 6 market structuring  
-- Sovereign climate finance strategies  
-- Carbon-linked financial instruments  
-- Adaptation market mechanisms  
-
----
-
-## Full Document
-
-📄 [Download CM4GE 4.0](./docs/cm4ge-full.pdf)
-
----
+This framework is a policy and structuring analysis. It is not legal, tax or investment advice and does not replace jurisdiction-specific legal opinions. The regulatory analysis in Version 5.1 has a cut-off date of 19 December 2026.
 
 ## About
 
-CM4GE is developed by Equiterra Capital as part of its mission to build next-generation climate finance systems.
-
----
-
-*Equiterra Capital | Finance • Equity • Earth*
-
-# CM4GE — Executive Summary
-
-## A Structural Problem
-
-Carbon markets have demonstrated the ability to measure and exchange mitigation outcomes.
-
-But they remain:
-- fragmented  
-- volatile  
-- disconnected from sovereign systems  
-
-They are not failing.  
-They are incomplete.
-
----
-
-## The CM4GE Proposition
-
-CM4GE reframes carbon markets as:
-
-> **Sovereign climate finance infrastructure**
-
-This connects:
-- environmental outcomes  
-- national accounting systems  
-- global capital markets  
-
----
-
-## Key Components
-
-### 1. Sovereign Integration
-Carbon becomes:
-- part of national balance sheets  
-- linked to NDCs  
-- embedded in fiscal strategy  
-
----
-
-### 2. Integrity as Financial Requirement
-Markets require:
-- robust MRV  
-- digital monitoring  
-- transparent accounting  
-
-Integrity = investability
-
----
-
-### 3. Article 6 as Settlement Layer
-Article 6 enables:
-- cross-border transfer of mitigation outcomes  
-- accounting discipline (corresponding adjustments)  
-- sovereign authorization  
-
----
-
-### 4. Capital Market Integration
-Carbon evolves into:
-- an investment-grade asset class  
-- supported by:
-  - offtake agreements  
-  - blended finance  
-  - financial instruments  
-
----
-
-### 5. Equity as Structural Principle
-CM4GE ensures:
-- value flows to the Global South  
-- ecological capital is monetized fairly  
-- communities participate in benefits  
-
----
-
-## Strategic Outcome
-
-Carbon markets evolve into:
-
-> A global system capable of mobilizing capital at scale for climate action.
-
----
-
-*Equiterra Capital*
-
-# Article 6 — The Global Settlement Layer
-
-## Concept
-
-Article 6 of the Paris Agreement introduces the accounting infrastructure required for global carbon markets.
-
-It enables:
-- transfer of mitigation outcomes across borders  
-- prevention of double counting  
-- integration with national climate commitments  
-
----
-
-## Core Mechanisms
-
-### Article 6.2 — Cooperative Approaches
-- Bilateral / multilateral agreements  
-- ITMO transfers  
-- Flexible market structures  
-
----
-
-### Article 6.4 — Centralized Mechanism
-- UN-governed system  
-- Standardized methodologies  
-- Global credibility layer  
-
----
-
-## Corresponding Adjustments
-
-Key function:
-- ensures emissions reductions are counted only once  
-
-This transforms carbon into:
-> **Sovereign-accounted assets**
-
----
-
-## Strategic Role
-
-Article 6 functions as:
-
-> **The settlement infrastructure of global carbon markets**
-
-Equivalent to:
-- clearing systems in financial markets  
-
----
-
-## Implication
-
-Carbon markets evolve from:
-- fragmented systems  
-
-to:
-- **globally interoperable financial infrastructure**
-
----
-
-*Equiterra Capital*
-
-# CM4GE Implementation Roadmap (2026–2035)
-
-## Phase 1 — Institutional Foundations (2026–2027)
-- National carbon frameworks  
-- Regulatory alignment  
-- MRV infrastructure  
-
----
-
-## Phase 2 — Market Infrastructure (2027–2029)
-- Article 6 activation  
-- Registry interoperability  
-- methodology scaling  
-
----
-
-## Phase 3 — Capital Integration (2029–2032)
-- institutional participation  
-- financial products  
-- long-term offtake structures  
-
----
-
-## Phase 4 — Global Scaling (2032–2035)
-- sovereign integration  
-- global market convergence  
-- carbon as macro-financial asset  
-
----
-
-## Objective
-
-To transition carbon markets from:
-- niche instruments  
-
-to:
-- **core global financial infrastructure**
-
----
-
-*Equiterra Capital*
+CM4GE is developed by Equiterra Capital LLC. Equiterra Capital connects Article 6 sovereign structuring, compliance and voluntary carbon markets, and natural capital finance. Website: [equiterra.capital](https://equiterra.capital). Contact: info@equiterra.capital.

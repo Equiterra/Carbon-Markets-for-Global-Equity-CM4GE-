@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you cite CM4GE, please cite the edition and date you used."
+type: report
+title: "CM4GE: Carbon Markets for Global Equity. Sovereign Climate Finance Architecture. From Sovereign Authorization to Fiscal Integration"
+version: "5.1"
+date-released: 2026-12-19
+authors:
+  - family-names: Leroy
+    given-names: Alexis Ludwig
+    affiliation: "Equiterra Capital LLC"
+institution:
+  name: "Equiterra Capital LLC"
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/Equiterra/Carbon-Markets-for-Global-Equity-CM4GE-"
+url: "https://equiterra.capital"
+abstract: >-
+  CM4GE is a framework for sovereigns, multilateral development banks and
+  institutional investors on moving carbon markets from project-level credits
+  to sovereign-authorized, bankable and equitably shared climate finance, with
+  Article 6 of the Paris Agreement as the settlement layer. Version 5.1
+  incorporates Implementing Regulation (EU) 2026/2498 on CBAM and the
+  Article 6 guidance issued at CMA.8 in Antalya in November 2026.
+keywords:
+  - carbon markets
+  - Article 6
+  - climate finance
+  - CBAM
+  - sovereign authorization
+  - corresponding adjustments
+  - Global South
