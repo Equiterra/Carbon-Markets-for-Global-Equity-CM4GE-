@@ -8,12 +8,12 @@ CM4GE (Carbon Markets for Global Equity) is a framework for sovereigns, multilat
 
 ## Current edition: Version 5.1 (19 December 2026)
 
-| Language | Document | Pages |
+| Language | Pages | Access |
 |---|---|---|
-| English | [CM4GE_V5.1_EN.pdf](releases/v5.1/CM4GE_V5.1_EN.pdf) | 76 |
-| Spanish | [CM4GE_V5.1_ES.pdf](releases/v5.1/CM4GE_V5.1_ES.pdf) | 85 |
+| English | 76 | Registered download at [equiterra.capital](https://www.equiterra.capital/) |
+| Spanish | 85 | Registered download at [equiterra.capital](https://www.equiterra.capital/) |
 
-Checksums are in [releases/v5.1/SHA256SUMS.txt](releases/v5.1/SHA256SUMS.txt). Earlier editions are kept in [archive](archive/). See the [changelog](CHANGELOG.md) for what each edition changed.
+The 5.1 PDFs are distributed from the Equiterra website after a short registration, not from this repository. SHA-256 checksums of the published files are in [releases/v5.1/SHA256SUMS.txt](releases/v5.1/SHA256SUMS.txt) so that a downloaded copy can be verified. Version 4.0 and earlier editions are kept in [archive](archive/). See the [changelog](CHANGELOG.md) for what each edition changed.
 
 Version 5.1 follows two regulatory events: Commission Implementing Regulation (EU) 2026/2498 on recognition of carbon prices paid in third countries under the EU Carbon Border Adjustment Mechanism (CBAM), and the Article 6 guidance issued at the eighth session of the Conference of the Parties serving as the meeting of the Parties to the Paris Agreement (CMA.8) in Antalya in November 2026.
 

@@ -4,7 +4,7 @@ Each edition is a fixed document. Dates are publication dates.
 
 ## Version 5.1, 19 December 2026
 
-Current edition. English (76 pages) and Spanish (85 pages). Retains the nine-part structure of Version 5.0 and changes the treatment of regulatory status, financial boundaries and execution disciplines.
+Current edition, distributed from equiterra.capital (checksums in this repository). English (76 pages) and Spanish (85 pages). Retains the nine-part structure of Version 5.0 and changes the treatment of regulatory status, financial boundaries and execution disciplines.
 
 - CBAM: Article 9 draft replaced by Implementing Regulation (EU) 2026/2498, adopted 5 November 2026, with conditional recognition and evidence requirements.
 - Article 6: Antalya (CMA.8) advance unedited decisions incorporated, with remaining implementation and funding matters identified.

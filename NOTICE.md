@@ -4,7 +4,7 @@ Copyright (c) 2026 Alexis Ludwig Leroy and Equiterra Capital LLC.
 
 ## Documents
 
-The CM4GE documents in `releases/` and `archive/` are licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0). The full text is in [LICENSE](LICENSE). Attribution should name the author, the edition and the date, and link to this repository.
+The CM4GE documents, whether distributed from `archive/` or from the Equiterra website, are licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0). The full text is in [LICENSE](LICENSE). Attribution should name the author, the edition and the date, and link to this repository or to equiterra.capital.
 
 ## Names and marks
 
